@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Philipp Phan</title>
+<meta name="description" content="Philipp Phan, Software Engineer in Munich. Backend, full stack and cloud.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&family=Fragment+Mono&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#111316;--ink:#e4e2dd;--soft:#9a9893;--dim:#6c6b67;--accent:#ff5a4e;--pill:transparent;--mono:"Fragment Mono",ui-monospace,Menlo,monospace;--card:rgba(255,255,255,.04)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--soft);font:16px/1.65 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+::selection{background:var(--accent);color:#fff}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+.glow{pointer-events:none;position:fixed;inset:0;z-index:0;background:radial-gradient(600px at var(--x,50%) var(--y,30%),rgba(255,90,78,.06),transparent 80%)}
+.page{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:0 24px}
+@media(min-width:1024px){.page{display:flex;gap:64px;padding:0 48px}}
+
+/* linke Spalte */
+header{padding:64px 0 24px}
+@media(min-width:1024px){header{position:sticky;top:0;height:100vh;width:46%;display:flex;flex-direction:column;justify-content:space-between;padding:96px 0}}
+.lang{font:13px/1.4 var(--mono);color:var(--dim);margin-bottom:28px}
+.lang a{padding:6px 2px}
+.lang a[aria-current]{color:var(--accent)}
+.lang a:not([aria-current]):hover{color:var(--ink)}
+.photo{display:block;width:112px;height:112px;border-radius:3px;object-fit:cover;object-position:center 30%;margin-bottom:24px;border:2px solid rgba(255,255,255,.08)}
+h1{margin:0;color:var(--ink);font-size:clamp(40px,5vw,54px);font-weight:800;letter-spacing:-.035em;line-height:1.05}
+.role{margin-top:14px;color:var(--accent);font:14px/1.4 var(--mono)}
+nav ul{list-style:none;margin:56px 0 0;padding:0;display:none}
+@media(min-width:1024px){nav ul{display:block}}
+nav a{display:flex;align-items:center;gap:16px;padding:10px 0;font:13px/1.4 var(--mono);color:var(--dim)}
+nav a::before{content:"";height:1px;width:32px;background:var(--dim);transition:width .2s,background .2s}
+nav a:hover,nav a.on{color:var(--ink)}
+nav a:hover::before,nav a.on::before{width:64px;background:var(--ink)}
+.social{display:flex;gap:20px;margin-top:32px;align-items:center}
+.social a{color:var(--soft);display:flex;align-items:center;gap:8px;font-size:15px}
+.social a:hover{color:var(--ink)}
+.social svg{width:22px;height:22px}
+
+/* rechte Spalte */
+main{padding:24px 0 96px}
+@media(min-width:1024px){main{width:54%;padding:96px 0}}
+section{margin-bottom:96px;scroll-margin-top:96px}
+.sh{display:block;margin:0 0 24px;color:var(--ink);font:13px/1.4 var(--mono)}
+@media(max-width:1023px){.sh{position:sticky;top:0;z-index:2;margin:0 -24px 24px;padding:16px 24px;background:rgba(17,19,22,.85);backdrop-filter:blur(8px)}}
+@media(min-width:1024px){.sh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+#about p{margin:0 0 16px}
+#about b{color:var(--ink);font-weight:500}
+ol{list-style:none;margin:0;padding:0}
+.item{position:relative;display:grid;gap:8px;padding:20px 0;margin-bottom:8px;transition:opacity .2s}
+@media(min-width:640px){.item{grid-template-columns:150px 1fr;gap:24px}}
+@media(min-width:1024px){
+  .item{padding:20px 24px;margin:0 -24px 12px;border-radius:3px}
+  .item::before{content:"";position:absolute;inset:0;border-radius:3px;transition:background .2s,box-shadow .2s;z-index:-1}
+  .item:hover::before{background:var(--card);box-shadow:inset 0 0 0 1px #33302e}
+  ol:hover .item:not(:hover){opacity:.5}
+}
+.when{font:12px/1.4 var(--mono);color:var(--dim);padding-top:5px;white-space:nowrap}
+.item h3{margin:0;color:var(--ink);font-size:17px;font-weight:700;line-height:1.35;letter-spacing:-.01em}
+.item h3 span{color:var(--soft)}
+.item:hover h3{color:var(--accent)}
+.item p{margin:8px 0 0;font-size:15px}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
+.pills li{color:#ff8a80;border:1px solid #5a2a26;font:12px/1.5 var(--mono);padding:2px 8px;border-radius:2px}
+.more{display:inline-flex;align-items:center;gap:8px;margin-top:20px;color:var(--ink);font-weight:600}
+.more:hover{color:var(--accent)}
+footer{max-width:420px;font-size:14px;color:var(--dim)}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="glow" id="glow"></div>
+<div class="page">
+
+  <header>
+    <div>
+      <nav class="lang" aria-label="Language"><a href="../index.html" hreflang="de" lang="de">de</a> / <a aria-current="page">en</a></nav>
+      <img class="photo" src="../photo.jpg" alt="Philipp Phan" width="112" height="112" onerror="this.remove()">
+      <h1>Philipp Phan</h1>
+      <div class="role">software engineer, munich</div>
+      <nav aria-label="Sections">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#projects">Project</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="social">
+      <a href="https://github.com/Ph1L42" aria-label="GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+      <a href="mailto:philippphan@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>philippphan@gmail.com</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" aria-label="About">
+      <h2 class="sh">About</h2>
+      <p>I'm a software engineer based in Munich and I enjoy working on the backend most. I care about building systems that run reliably and are still easy to change.</p>
+      <p>I finished my Master's in Information Systems in May 2026. I'm now looking for a full-time role and can start right away.</p>
+    </section>
+
+    <section id="experience" aria-label="Experience">
+      <h2 class="sh">Experience</h2>
+      <ol>
+        <li class="item">
+          <div class="when">2025 to 2026</div>
+          <div>
+            <h3>Working Student, Backend <span>· BMW Group</span></h3>
+            <ul class="pills"><li>AWS Lambda</li><li>GraphQL</li><li>TypeScript</li><li>Terraform</li><li>MongoDB</li><li>GitHub Actions</li></ul>
+          </div>
+        </li>
+        <li class="item">
+          <div class="when">2023 to 2025</div>
+          <div>
+            <h3>Working Student, Software Development <span>· adesso SE</span></h3>
+            <ul class="pills"><li>Java</li><li>Spring Boot</li><li>Angular</li><li>PostgreSQL</li></ul>
+          </div>
+        </li>
+        <li class="item">
+          <div class="when">2022 to 2023</div>
+          <div>
+            <h3>Rotational Internship <span>· adesso SE</span></h3>
+            <ul class="pills"><li>Java</li><li>Spring Boot</li><li>Angular</li></ul>
+          </div>
+        </li>
+      </ol>
+      <a class="more" href="mailto:philippphan@gmail.com?subject=CV">Request my CV <span aria-hidden="true">→</span></a>
+    </section>
+
+    <section id="education" aria-label="Education">
+      <h2 class="sh">Education</h2>
+      <ol>
+        <li class="item">
+          <div class="when">2024 to 2026</div>
+          <div>
+            <h3>M.Sc. Information Systems <span>· Munich University of Applied Sciences</span></h3>
+            <p>Master's thesis on the energy efficiency of LLM inference. I compared vLLM, Ollama and llama.cpp on an NVIDIA A100 and built a measurement framework in Python for it.</p>
+            <ul class="pills"><li>Python</li><li>Docker</li><li>NVIDIA A100</li></ul>
+          </div>
+        </li>
+        <li class="item">
+          <div class="when">2020 to 2024</div>
+          <div>
+            <h3>B.Sc. Information Systems <span>· Technische Hochschule Ingolstadt</span></h3>
+            <p>Bachelor's thesis on IT security in the software development process, including a vulnerability analysis of a real project.</p>
+            <ul class="pills"><li>SonarQube</li><li>OWASP ZAP</li><li>Burp Suite</li></ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="projects" aria-label="Project">
+      <h2 class="sh">Project</h2>
+      <ol>
+        <li class="item">
+          <div class="when">since 2026</div>
+          <div>
+            <h3>Member and Ticket Management <span>· KSG München e.V.</span></h3>
+            <p>A web app for a Munich sports and culture club, with login, member management and ticket booking. I've been building it since May 2026.</p>
+            <ul class="pills"><li>Next.js</li><li>TypeScript</li><li>PostgreSQL</li></ul>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <footer>Built by hand with HTML and CSS, hosted on GitHub Pages.</footer>
+  </main>
+</div>
+
+<script>
+{
+  const g=document.getElementById('glow');
+  window.addEventListener('pointermove',e=>{g.style.setProperty('--x',e.clientX+'px');g.style.setProperty('--y',e.clientY+'px')},{passive:true});
+  const links=[...document.querySelectorAll('nav a')];
+  const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}}},{rootMargin:'-40% 0px -55% 0px'});
+  document.querySelectorAll('main section').forEach(s=>io.observe(s));
+}
+</script>
+</body>
+</html>
