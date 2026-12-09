@@ -51,6 +51,12 @@ section{margin-bottom:96px;scroll-margin-top:96px}
 #about p{margin:0 0 16px}
 #about b{color:var(--ink);font-weight:500}
 ol{list-style:none;margin:0;padding:0}
+.skills{margin:0}
+.skills div{display:grid;gap:8px;padding:12px 0}
+@media(min-width:640px){.skills div{grid-template-columns:150px 1fr;gap:24px}}
+.skills dt{font:12px/1.4 var(--mono);color:var(--dim);padding-top:5px}
+.skills dd{margin:0}
+.skills .pills{margin:0}
 .item{position:relative;display:grid;gap:8px;padding:20px 0;margin-bottom:8px;transition:opacity .2s}
 @media(min-width:640px){.item{grid-template-columns:150px 1fr;gap:24px}}
 @media(min-width:1024px){
@@ -85,6 +91,7 @@ footer{max-width:420px;font-size:14px;color:var(--dim)}
       <nav aria-label="Abschnitte">
         <ul>
           <li><a href="#about">Über mich</a></li>
+          <li><a href="#skills">Skills</a></li>
           <li><a href="#experience">Erfahrung</a></li>
           <li><a href="#education">Studium</a></li>
           <li><a href="#projects">Projekt</a></li>
@@ -104,7 +111,19 @@ footer{max-width:420px;font-size:14px;color:var(--dim)}
       <p>Ich bin Software Engineer aus München und arbeite am liebsten im Backend. Mich interessiert, wie man Systeme so baut, dass sie zuverlässig laufen und sich trotzdem schnell weiterentwickeln lassen.</p>
       <p>Während des Studiums war ich mehrere Jahre als Werkstudent bei <b>adesso</b> und bei der <b>BMW Group</b>, mit Fokus auf Webentwicklung und Cloud.</p>
       <p>Besonders gespannt bin ich, wie KI die Softwareentwicklung verändern wird. Vieles, was heute noch Handarbeit ist, wird in ein paar Jahren ganz anders aussehen, und ich will dabei sein, wenn das passiert.</p>
-      <p>Nebenbei baue ich eine Webanwendung für einen Münchner Fußball-Fanclub. Seit September 2026 habe ich meinen Master in der Tasche und suche jetzt eine Festanstellung. Loslegen kann ich sofort.</p>
+      <p>Nebenbei baue ich eine Webanwendung für einen Münchner Fußball-Fanclub. Im September 2026 habe ich meinen Master in Wirtschaftsinformatik abgeschlossen und suche jetzt eine Festanstellung. Ich kann sofort anfangen.</p>
+    </section>
+
+    <section id="skills" aria-label="Skills">
+      <h2 class="sh">Skills</h2>
+      <dl class="skills">
+        <div><dt>Sprachen</dt><dd><ul class="pills"><li>Java</li><li>TypeScript</li><li>Python</li><li>SQL</li></ul></dd></div>
+        <div><dt>Backend</dt><dd><ul class="pills"><li>Spring Boot</li><li>Node.js</li><li>GraphQL</li></ul></dd></div>
+        <div><dt>Frontend</dt><dd><ul class="pills"><li>Angular</li><li>React</li><li>Next.js</li></ul></dd></div>
+        <div><dt>Cloud und DevOps</dt><dd><ul class="pills"><li>AWS Lambda</li><li>Terraform</li><li>Docker</li><li>GitHub Actions</li></ul></dd></div>
+        <div><dt>Datenbanken</dt><dd><ul class="pills"><li>PostgreSQL</li><li>MongoDB</li></ul></dd></div>
+        <div><dt>Arbeitsweise</dt><dd><ul class="pills"><li>Scrum</li><li>Code Reviews</li><li>Requirements Engineering</li></ul></dd></div>
+      </dl>
     </section>
 
     <section id="experience" aria-label="Erfahrung">
@@ -114,6 +133,7 @@ footer{max-width:420px;font-size:14px;color:var(--dim)}
           <div class="when">2025 bis 2026</div>
           <div>
             <h3>Werkstudent Backend <span>· BMW Group</span></h3>
+            <p>Backend des ConnectedDrive Store, über den digitale Fahrzeugdienste in über 40 Ländern verkauft werden. Mitarbeit an der GraphQL API auf AWS Lambda, über die Inhalte ins Fahrzeug, in die My BMW App und ins Web gehen. Eine Lambda habe ich von Python nach TypeScript migriert, um Laufzeit und Kosten zu senken.</p>
             <ul class="pills"><li>AWS Lambda</li><li>GraphQL</li><li>TypeScript</li><li>Terraform</li><li>MongoDB</li><li>GitHub Actions</li></ul>
           </div>
         </li>
@@ -121,6 +141,7 @@ footer{max-width:420px;font-size:14px;color:var(--dim)}
           <div class="when">2023 bis 2025</div>
           <div>
             <h3>Werkstudent Softwareentwicklung <span>· adesso SE</span></h3>
+            <p>Fachanwendung für ein bayerisches Ministerium. Neue Features in Backend und Frontend, im Scrum Team mit Code Reviews.</p>
             <ul class="pills"><li>Java</li><li>Spring Boot</li><li>Angular</li><li>PostgreSQL</li></ul>
           </div>
         </li>
@@ -128,6 +149,7 @@ footer{max-width:420px;font-size:14px;color:var(--dim)}
           <div class="when">2022 bis 2023</div>
           <div>
             <h3>Rotationspraktikum <span>· adesso SE</span></h3>
+            <p>Ein halbes Jahr im Projektteam, abwechselnd als Entwickler, Requirements Engineer und Scrum Master.</p>
             <ul class="pills"><li>Java</li><li>Spring Boot</li><li>Angular</li></ul>
           </div>
         </li>
@@ -163,7 +185,7 @@ footer{max-width:420px;font-size:14px;color:var(--dim)}
         <li class="item">
           <div class="when">seit 2026</div>
           <div>
-            <h3>Mitglieder und Ticketverwaltung <span>· KSG München e.V.</span></h3>
+            <h3>Mitglieder und Ticketverwaltung <span>· Nebenprojekt</span></h3>
             <p>Eine Webanwendung für einen Münchner Fußball-Fanclub, mit Login, Mitgliederverwaltung und Ticketbuchung. Ich entwickle sie seit Mai 2026.</p>
             <ul class="pills"><li>Next.js</li><li>TypeScript</li><li>PostgreSQL</li></ul>
           </div>
@@ -179,9 +201,19 @@ footer{max-width:420px;font-size:14px;color:var(--dim)}
 {
   const g=document.getElementById('glow');
   window.addEventListener('pointermove',e=>{g.style.setProperty('--x',e.clientX+'px');g.style.setProperty('--y',e.clientY+'px')},{passive:true});
-  const links=[...document.querySelectorAll('nav a')];
-  const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}}},{rootMargin:'-40% 0px -55% 0px'});
-  document.querySelectorAll('main section').forEach(s=>io.observe(s));
+  const links=[...document.querySelectorAll('nav a[href^="#"]')];
+  const secs=[...document.querySelectorAll('main section')];
+  let queued=false;
+  const spy=()=>{
+    queued=false;
+    let cur=secs[0];
+    for(const s of secs){if(s.getBoundingClientRect().top<=innerHeight*.35)cur=s}
+    if(innerHeight+scrollY>=document.documentElement.scrollHeight-2)cur=secs[secs.length-1];
+    links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur.id));
+  };
+  addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(spy)}},{passive:true});
+  addEventListener('resize',spy);
+  spy();
 }
 </script>
 </body>
